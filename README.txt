@@ -11,7 +11,7 @@ basil-wiki-pack-1-2048         720 PNG images. A number at the end of a name is 
 basil-dats-pack-1-2048         722 DAT files that replace the maps in the game's own map window.
 pages.json                     Which image and which DATs belong to which zone and map.
 
-The DATs cover every zone map the game shows, including a few pages the game has but does not use like Nyzul. Some zones, notably the assault zones, have maps that are a bit weird, which is owed to the geometry of these zones. 
+The DATs cover every zone map the game shows, except the route charts on ferries, airships and barges. A few pages the game has but does not use are also left alone. Some zones, such as Nyzul Isle, have an image only. Some zones, notably the assault zones, have maps that are a bit weird, which is owed to the geometry of these zones. 
 
 Battlefields and other zones without a map in the game have an image only.
 
